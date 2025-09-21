@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gura Login</title>
+    <link rel="icon" type="image/png" href="gura (2).jpg">
+    <link rel="stylesheet" href="styles.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="wrapper">
+        <form action="/login" method="post" id="loginForm">
+            <h1>Login</h1>
+            <div class="input-box">
+                <input type="text" name="username" placeholder="Username" required>
+                <i class='bx bx-user'></i>
+            </div>
+            <div class="input-box">
+                <input type="password" name="password" placeholder="Password" id="password" required
+                       pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[^\w\d\s]).{8,}"
+                       title="Must contain at least one lowercase letter, one uppercase letter, one digit, one symbol, and be at least 8 characters long.">
+                <i class='bx bx-lock'></i>
+                <i class='bx bx-show-alt password-toggle' id="password-toggle"></i>
+            </div>
+
+            <div class="remember-forgot">
+                <label><input type="checkbox" name="remember">Remember me</label>
+                <a href="#">Forgot password?</a>
+            </div>
+            
+            <!-- Added an ID to the button for JavaScript to target -->
+            <button type="submit" class="btn" id="loginButton">Login</button>
+            
+            <div class="register-link">
+                <p>Don't have an account? <a href="form.html">Register</a></p>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
